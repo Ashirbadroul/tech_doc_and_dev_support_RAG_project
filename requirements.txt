@@ -1,0 +1,11 @@
+langchain
+langchain-text-splitters
+langchain-community
+langchain-google-genai
+langchain-chroma
+chromadb
+pypdf
+markdown
+streamlit
+python-dotenv
+unstructured
